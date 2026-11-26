@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""One-Star Review of Something Essential — gravity.
+"""One-Star Review of Something Essential — Wi-Fi.
 
-Writes a single deadpan one-star review of gravity to /output/entry.txt
+Writes a single deadpan one-star review of Wi-Fi to /output/entry.txt
 (or $MAKEFUN_OUTPUT_DIR/entry.txt when set). Deterministic, no network,
 no randomness.
 """
@@ -10,8 +10,8 @@ import os
 import sys
 
 REVIEW = (
-    "One star. Drops everything I own, every single time, "
-    "and has never once apologised."
+    "One star. Works flawlessly all day, then vanishes the second "
+    "I actually need it. No warning, no apology, just loading."
 )
 
 
